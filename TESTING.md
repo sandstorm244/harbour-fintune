@@ -166,6 +166,9 @@ result reaches the screen or the speaker. Lines without it are only checked here
 ### Background and system
 
 - [ ] Screen locked: playback continues; lockscreen and headset buttons work (MPRIS).
+- [ ] Autoplay off, screen locked, let the last song end: the log shows `BUS EOS`, and
+      `pactl list sink-inputs` shows FinTune's stream `Corked: yes` (an uncorked one keeps the
+      phone from suspending). Tapping play afterwards replays the song.
 - [ ] Cover shows the song and play/pause works.
 - [ ] The mini-player shows on every page except Now Playing and opens it on tap.
 - [ ] Closing the app stops the audio.
