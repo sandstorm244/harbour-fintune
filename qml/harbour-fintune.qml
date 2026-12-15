@@ -99,6 +99,20 @@ ApplicationWindow {
         audioOnly: true
     }
 
+    // Stereo speakers that follow rotation (Jolla Phone 2026 only, its own speakers only):
+    // swap left/right in one landscape, mono upright. logic.js speakerChannelMode decides.
+    readonly property string orientationName: orientation === Orientation.LandscapeInverted ? "landscape-inverted"
+                                             : orientation === Orientation.Landscape ? "landscape"
+                                             : orientation === Orientation.PortraitInverted ? "portrait-inverted"
+                                             : "portrait"
+    readonly property int speakerChannels: Logic.speakerChannelMode(
+        Logic.speakerSwapDevice(backend.hwRelease), orientationName, player.audioDevice)
+    onSpeakerChannelsChanged: {
+        console.log("FinTune: speaker channels " + ["normal", "swapped", "mono"][speakerChannels]
+                    + " (" + orientationName + ", " + player.audioDevice + ")")
+        player.setChannelMode(speakerChannels)
+    }
+
     // Thin mirror of the app state for MPRIS + the cover (which bind to `nowPlaying`).
     QtObject {
         id: nowPlaying

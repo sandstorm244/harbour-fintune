@@ -15,6 +15,8 @@ Item {
     property bool trackLaneReady: false  // pyTrack (per-track-start small calls) imported and callable
     property bool ytmReady: false        // ytm (YouTube Music metadata) imported and callable
     property string ytdlpVersion: ""
+    // The device's /etc/hw-release (NAME, ID, MER_HA_DEVICE, ...); {} until read.
+    property var hwRelease: ({})
     property bool updating: false
     property bool installing: false      // downloading yt-dlp into the app data dir
     property real installPct: -1
@@ -662,6 +664,7 @@ Item {
                 backend.loadDownloadLocation()
                 backend.loadPotStatus()
                 backend.loadFastResolveStatus()
+                py.call("youfish.hw_release", [], function(r) { backend.hwRelease = r || {} })
             })
             // The YouTube Music metadata layer (separate module, same worker).
             importModule("ytm", function() {

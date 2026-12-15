@@ -4671,5 +4671,18 @@ class YtmDebugShape(unittest.TestCase):
         self.assertTrue(self.logged[2].startswith("home raw-head: {"))
 
 
+class HwRelease(unittest.TestCase):
+    def test_parses_quoted_and_bare_values(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "hw-release")
+            with open(p, "w") as f:
+                f.write('# comment\nNAME="Jolla Phone"\nID=jp2601\n\nMER_HA_DEVICE=\'jp2601\'\nbogus\n')
+            self.assertEqual(youfish.hw_release(p),
+                             {"NAME": "Jolla Phone", "ID": "jp2601", "MER_HA_DEVICE": "jp2601"})
+
+    def test_missing_file_is_empty(self):
+        self.assertEqual(youfish.hw_release("/nonexistent/hw-release"), {})
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

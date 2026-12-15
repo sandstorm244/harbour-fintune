@@ -111,42 +111,42 @@
 <context>
     <name>Backend</name>
     <message>
-        <location filename="../qml/Backend.qml" line="109"/>
+        <location filename="../qml/Backend.qml" line="112"/>
         <source>resolve failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="165"/>
+        <location filename="../qml/Backend.qml" line="167"/>
         <source>search failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="172"/>
+        <location filename="../qml/Backend.qml" line="174"/>
         <source>couldn&apos;t load home</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="256"/>
+        <location filename="../qml/Backend.qml" line="259"/>
         <source>Requesting a code…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="309"/>
+        <location filename="../qml/Backend.qml" line="312"/>
         <source>Importing from browser…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="316"/>
+        <location filename="../qml/Backend.qml" line="320"/>
         <source>Imported, but the session looks signed out.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="325"/>
+        <location filename="../qml/Backend.qml" line="329"/>
         <source>Signed in as %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/Backend.qml" line="326"/>
+        <location filename="../qml/Backend.qml" line="330"/>
         <source>Imported %n cookie(s).</source>
         <translation>
             <numerusform>Imported %n cookie.</numerusform>
@@ -154,42 +154,42 @@
         </translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="329"/>
+        <location filename="../qml/Backend.qml" line="333"/>
         <source>Import failed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="535"/>
+        <location filename="../qml/Backend.qml" line="539"/>
         <source>update failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="566"/>
+        <location filename="../qml/Backend.qml" line="570"/>
         <source>Downloading the importable yt-dlp…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="604"/>
+        <location filename="../qml/Backend.qml" line="608"/>
         <source>Starting…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="612"/>
+        <location filename="../qml/Backend.qml" line="616"/>
         <source>Checking for the latest provider…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="721"/>
+        <location filename="../qml/Backend.qml" line="726"/>
         <source>Enter this code to sign in.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="728"/>
+        <location filename="../qml/Backend.qml" line="733"/>
         <source>Signed in.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="730"/>
+        <location filename="../qml/Backend.qml" line="735"/>
         <source>Login failed.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -205,22 +205,22 @@
 <context>
     <name>DownloadsPage</name>
     <message>
-        <location filename="../qml/pages/DownloadsPage.qml" line="46"/>
+        <location filename="../qml/pages/DownloadsPage.qml" line="39"/>
         <source>Downloads</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DownloadsPage.qml" line="89"/>
+        <location filename="../qml/pages/DownloadsPage.qml" line="82"/>
         <source>Remove download</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DownloadsPage.qml" line="139"/>
+        <location filename="../qml/pages/DownloadsPage.qml" line="132"/>
         <source>No downloads</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/DownloadsPage.qml" line="140"/>
+        <location filename="../qml/pages/DownloadsPage.qml" line="133"/>
         <source>Long-press a song and choose Download to save it for offline play.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -228,69 +228,69 @@
 <context>
     <name>EqualizerPage</name>
     <message>
-        <location filename="../qml/pages/EqualizerPage.qml" line="13"/>
         <location filename="../qml/pages/EqualizerPage.qml" line="14"/>
+        <location filename="../qml/pages/EqualizerPage.qml" line="15"/>
         <source>%1 Hz</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/EqualizerPage.qml" line="14"/>
+        <location filename="../qml/pages/EqualizerPage.qml" line="15"/>
         <source>%1 kHz</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/EqualizerPage.qml" line="16"/>
+        <location filename="../qml/pages/EqualizerPage.qml" line="17"/>
         <source>Flat</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/EqualizerPage.qml" line="16"/>
+        <location filename="../qml/pages/EqualizerPage.qml" line="17"/>
         <source>Bass boost</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/EqualizerPage.qml" line="16"/>
+        <location filename="../qml/pages/EqualizerPage.qml" line="17"/>
         <source>Treble boost</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/EqualizerPage.qml" line="16"/>
+        <location filename="../qml/pages/EqualizerPage.qml" line="17"/>
         <source>Rock</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/EqualizerPage.qml" line="17"/>
+        <location filename="../qml/pages/EqualizerPage.qml" line="18"/>
         <source>Pop</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/EqualizerPage.qml" line="17"/>
+        <location filename="../qml/pages/EqualizerPage.qml" line="18"/>
         <source>Vocal</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/EqualizerPage.qml" line="17"/>
+        <location filename="../qml/pages/EqualizerPage.qml" line="18"/>
         <source>Electronic</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/EqualizerPage.qml" line="49"/>
-        <location filename="../qml/pages/EqualizerPage.qml" line="52"/>
+        <location filename="../qml/pages/EqualizerPage.qml" line="42"/>
+        <location filename="../qml/pages/EqualizerPage.qml" line="45"/>
         <source>Equalizer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/EqualizerPage.qml" line="53"/>
+        <location filename="../qml/pages/EqualizerPage.qml" line="46"/>
         <source>Apply the band gains below to playback.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/EqualizerPage.qml" line="61"/>
+        <location filename="../qml/pages/EqualizerPage.qml" line="54"/>
         <source>Preset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/EqualizerPage.qml" line="88"/>
+        <location filename="../qml/pages/EqualizerPage.qml" line="81"/>
         <source>%1 dB</source>
         <translation type="unfinished"></translation>
     </message>
@@ -341,97 +341,97 @@
 <context>
     <name>HomePage</name>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="57"/>
+        <location filename="../qml/pages/HomePage.qml" line="58"/>
         <source>More</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="59"/>
+        <location filename="../qml/pages/HomePage.qml" line="60"/>
         <source>Library</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="59"/>
+        <location filename="../qml/pages/HomePage.qml" line="60"/>
         <source>Playlists + Liked Music</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="60"/>
+        <location filename="../qml/pages/HomePage.qml" line="61"/>
         <source>Downloads</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="60"/>
+        <location filename="../qml/pages/HomePage.qml" line="61"/>
         <source>Offline tracks</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="61"/>
+        <location filename="../qml/pages/HomePage.qml" line="62"/>
         <source>History</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="61"/>
+        <location filename="../qml/pages/HomePage.qml" line="62"/>
         <source>Recently played</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="62"/>
+        <location filename="../qml/pages/HomePage.qml" line="63"/>
         <source>Settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="62"/>
+        <location filename="../qml/pages/HomePage.qml" line="63"/>
         <source>Account, appearance, playback</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="63"/>
+        <location filename="../qml/pages/HomePage.qml" line="64"/>
         <source>Providers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="63"/>
+        <location filename="../qml/pages/HomePage.qml" line="64"/>
         <source>yt-dlp, fast resolve, PO-token provider</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="64"/>
+        <location filename="../qml/pages/HomePage.qml" line="65"/>
         <source>SponsorBlock</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="64"/>
+        <location filename="../qml/pages/HomePage.qml" line="65"/>
         <source>Skip sponsors and other segments</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="111"/>
+        <location filename="../qml/pages/HomePage.qml" line="112"/>
         <source>Search</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="137"/>
+        <location filename="../qml/pages/HomePage.qml" line="138"/>
         <source>Your sign-in expired</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="138"/>
+        <location filename="../qml/pages/HomePage.qml" line="139"/>
         <source>Sign in for your recommendations</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="147"/>
+        <location filename="../qml/pages/HomePage.qml" line="148"/>
         <source>Google no longer accepts the saved session. Open music.youtube.com in the Sailfish browser (sign in if needed), then re-import. Tap for Settings.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="148"/>
+        <location filename="../qml/pages/HomePage.qml" line="149"/>
         <source>Your Quick picks, Listen again and Mixed-for-you shelves appear here once you&apos;re signed in. Tap to sign in.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="177"/>
+        <location filename="../qml/pages/HomePage.qml" line="178"/>
         <source>Nothing to show yet. Pull down to Search for a song, or sign in for your personalized home.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -457,33 +457,33 @@
 <context>
     <name>LyricsPage</name>
     <message>
-        <location filename="../qml/pages/LyricsPage.qml" line="20"/>
+        <location filename="../qml/pages/LyricsPage.qml" line="21"/>
         <source>Nothing playing.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/LyricsPage.qml" line="41"/>
+        <location filename="../qml/pages/LyricsPage.qml" line="42"/>
         <source>No lyrics found.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/LyricsPage.qml" line="79"/>
-        <location filename="../qml/pages/LyricsPage.qml" line="121"/>
+        <location filename="../qml/pages/LyricsPage.qml" line="75"/>
+        <location filename="../qml/pages/LyricsPage.qml" line="117"/>
         <source>Lyrics</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/LyricsPage.qml" line="143"/>
+        <location filename="../qml/pages/LyricsPage.qml" line="139"/>
         <source>Instrumental</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/LyricsPage.qml" line="144"/>
+        <location filename="../qml/pages/LyricsPage.qml" line="140"/>
         <source>No lyrics</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/LyricsPage.qml" line="145"/>
+        <location filename="../qml/pages/LyricsPage.qml" line="141"/>
         <source>Lyrics come from LRCLIB — not every track has them.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -499,89 +499,89 @@
 <context>
     <name>NowPlayingPage</name>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="27"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="28"/>
         <source>sponsor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="28"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="29"/>
         <source>self-promo</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="29"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="30"/>
         <source>interaction</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="30"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="31"/>
         <source>intro</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="31"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="32"/>
         <source>outro</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="32"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="33"/>
         <source>preview</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="33"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="34"/>
         <source>filler</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="34"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="35"/>
         <source>non-music</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="35"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="36"/>
         <source>segment</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="77"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="78"/>
         <source>Remove download</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="77"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="78"/>
         <source>Download</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="86"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="87"/>
         <source>Add to playlist</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="93"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="94"/>
         <source>Lyrics</source>
         <extracomment>Song lyrics</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="99"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="100"/>
         <source>Up next</source>
         <extracomment>The upcoming playback queue</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="104"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="105"/>
         <source>Now Playing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="366"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="367"/>
         <source>Skip %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/NowPlayingPage.qml" line="367"/>
+        <location filename="../qml/pages/NowPlayingPage.qml" line="368"/>
         <source>Skip</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1345,123 +1345,123 @@ It runs sandboxed by Deno: network only, no file writes, no subprocesses, no nat
 <context>
     <name>SponsorBlockPage</name>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="21"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="22"/>
         <source>Sponsor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="22"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="23"/>
         <source>Paid promotions, paid referrals, and direct advertisements.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="23"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="24"/>
         <source>Self-promotion</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="24"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="25"/>
         <source>Unpaid/self promotion: merch, donations, or plugging other creators.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="25"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="26"/>
         <source>Interaction reminder</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="26"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="27"/>
         <source>Reminders to like, subscribe, or follow.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="27"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="28"/>
         <source>Intro / intermission</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="28"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="29"/>
         <source>Intro animations or pauses with no real content.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="29"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="30"/>
         <source>Endcards / credits</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="30"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="31"/>
         <source>Endcards and credits at the end of the track.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="31"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="32"/>
         <source>Preview / recap</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="32"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="33"/>
         <source>A recap of earlier episodes or a preview of upcoming content.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="33"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="34"/>
         <source>Filler tangent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="34"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="35"/>
         <source>Tangential scenes not needed to follow the track.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="35"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="36"/>
         <source>Non-music section</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="36"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="37"/>
         <source>Non-music portions of a music video (e.g. spoken intros/outros).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="48"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="49"/>
         <source>SponsorBlock</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="51"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="52"/>
         <source>Enable SponsorBlock</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="52"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="53"/>
         <source>Skip community-marked segments. Fetching them sends the video ID to sponsor.ajay.app; nothing else is shared.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="71"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="72"/>
         <source>Auto-skip jumps past a segment silently. Show skip button leaves a tap-to-skip button in Now Playing while the segment plays, so you decide.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="74"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="75"/>
         <source>Categories</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="89"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="90"/>
         <source>Off</source>
         <extracomment>SponsorBlock category action: do nothing for this segment type</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="90"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="91"/>
         <source>Auto-skip</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SponsorBlockPage.qml" line="91"/>
+        <location filename="../qml/pages/SponsorBlockPage.qml" line="92"/>
         <source>Show skip button</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1469,44 +1469,44 @@ It runs sandboxed by Deno: network only, no file writes, no subprocesses, no nat
 <context>
     <name>harbour-fintune</name>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="569"/>
+        <location filename="../qml/harbour-fintune.qml" line="490"/>
         <source>Sign in to use playlists</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="581"/>
+        <location filename="../qml/harbour-fintune.qml" line="504"/>
         <source>Like removed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="581"/>
+        <location filename="../qml/harbour-fintune.qml" line="504"/>
         <source>Dislike removed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="585"/>
+        <location filename="../qml/harbour-fintune.qml" line="502"/>
         <source>Liked</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="585"/>
+        <location filename="../qml/harbour-fintune.qml" line="503"/>
         <source>Disliked</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="621"/>
-        <location filename="../qml/harbour-fintune.qml" line="623"/>
-        <location filename="../qml/harbour-fintune.qml" line="642"/>
+        <location filename="../qml/harbour-fintune.qml" line="522"/>
+        <location filename="../qml/harbour-fintune.qml" line="523"/>
+        <location filename="../qml/harbour-fintune.qml" line="535"/>
         <source>track</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="623"/>
+        <location filename="../qml/harbour-fintune.qml" line="523"/>
         <source>Downloading %1…</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/harbour-fintune.qml" line="647"/>
+        <location filename="../qml/harbour-fintune.qml" line="538"/>
         <source>Queued %n song(s) (%1 already saved)…</source>
         <translation>
             <numerusform>Queued %n song (%1 already saved)…</numerusform>
@@ -1514,7 +1514,7 @@ It runs sandboxed by Deno: network only, no file writes, no subprocesses, no nat
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/harbour-fintune.qml" line="648"/>
+        <location filename="../qml/harbour-fintune.qml" line="540"/>
         <source>Queued %n song(s)…</source>
         <translation>
             <numerusform>Queued %n song…</numerusform>
@@ -1522,32 +1522,32 @@ It runs sandboxed by Deno: network only, no file writes, no subprocesses, no nat
         </translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="650"/>
+        <location filename="../qml/harbour-fintune.qml" line="542"/>
         <source>All songs already downloaded</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="683"/>
+        <location filename="../qml/harbour-fintune.qml" line="573"/>
         <source>Downloading</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="695"/>
+        <location filename="../qml/harbour-fintune.qml" line="580"/>
         <source>Downloaded</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="695"/>
+        <location filename="../qml/harbour-fintune.qml" line="580"/>
         <source>Download failed: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="879"/>
+        <location filename="../qml/harbour-fintune.qml" line="727"/>
         <source>Couldn&apos;t play the next few tracks — stopped.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="1016"/>
+        <location filename="../qml/harbour-fintune.qml" line="863"/>
         <source>Loading…</source>
         <translation type="unfinished"></translation>
     </message>

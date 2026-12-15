@@ -7,6 +7,7 @@
 #include <QString>
 #include <QTimer>
 #include <QElapsedTimer>
+#include <atomic>
 #include <gst/gst.h>
 
 class HwVideoSink;
@@ -31,6 +32,9 @@ class VideoPlayer : public QQuickPaintedItem
     // Hardware decode: route video through droidvdec->droideglsink instead of the software
     // appsink. Set from Settings before play(); YOUFISH_HWDEC=1 forces it on for testing.
     Q_PROPERTY(bool hwDecode READ hwDecode WRITE setHwDecode NOTIFY hwDecodeChanged)
+    // PulseAudio sink the audio stream is playing on ("" until known; kept across stops).
+    // Polled with the position, so a switch to Bluetooth shows within half a second.
+    Q_PROPERTY(QString audioDevice READ audioDevice NOTIFY audioDeviceChanged)
     // Audio-only (music): build no video branch at all. The single source's audio pad feeds
     // the audio sink; the pipeline doesn't wait on a video sink that would get no data (which
     // otherwise hangs the state change to PLAYING). Set once before play().
@@ -81,6 +85,12 @@ public:
     // doesn't hard-clip (the distortion raw >100% causes). gain is linear (1.0 = no boost).
     Q_INVOKABLE void setBoost(double gain);
 
+    // Channel handling for phones whose stereo speakers ignore rotation: 0 = as is, 1 = swap
+    // left and right, 2 = mono. Applies live, to the next buffer, and persists across rebuilds.
+    // QML decides the mode (logic.js speakerChannelMode).
+    Q_INVOKABLE void setChannelMode(int mode);
+    QString audioDevice() const { return m_audioDevice; }
+
     // Per-track loudness normalization gain (linear, 1.0 = no change). Set from QML per track,
     // derived from YouTube's loudnessDb, and applied by a dedicated volume element before the
     // boost + limiter so tracks play at a consistent level. Persists across pipeline rebuilds.
@@ -95,6 +105,7 @@ signals:
     void durationChanged();
     void rateChanged();
     void hwDecodeChanged();
+    void audioDeviceChanged();
     void audioOnlyChanged();
     void errorOccurred(const QString &message);
     void ended();                     // video reached its natural end (for autoplay queues)
@@ -116,6 +127,7 @@ private:
     static void onMuxedPad(GstElement *bin, GstPad *pad, gpointer self);
     static GstFlowReturn onNewSample(GstElement *sink, gpointer self);
     static gboolean onBusMessage(GstBus *bus, GstMessage *msg, gpointer self);
+    static GstPadProbeReturn onChannelProbe(GstPad *pad, GstPadProbeInfo *info, gpointer self);
 
     QString m_videoUrl;
     QString m_audioUrl;
@@ -152,6 +164,13 @@ private:
     GstElement *m_boost = nullptr;
     GstElement *m_limiter = nullptr;
     double m_boostGain = 1.0;
+    // Channel stage (audioconvert -> capsfilter F32 stereo) right after scaletempo; a buffer
+    // probe on the capsfilter rewrites the samples per m_channelMode. Read on the streaming
+    // thread, hence atomic.
+    GstElement *m_chanConv = nullptr;
+    GstElement *m_chanCaps = nullptr;
+    std::atomic<int> m_channelMode{0};
+    QString m_audioDevice;
     // Per-track loudness normalization: a volume element before the boost, driven by setNormGain.
     GstElement *m_norm = nullptr;
     double m_normGain = 1.0;
