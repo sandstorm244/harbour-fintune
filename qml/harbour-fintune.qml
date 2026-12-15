@@ -611,6 +611,22 @@ ApplicationWindow {
                   thumb: item.thumb || "" })
     }
 
+    // Open a link pasted into Search (logic.js linkTarget). A song plays like a tapped search
+    // result; its radio answer is asked first because it carries the song's own title, artist and
+    // art, which a bare link doesn't. Playlists, albums and artists fill in their titles on load.
+    function openLinkTarget(t, onDone) {
+        if (t.target === "song") {
+            backend.musicRadio(t.videoId, function(res) {
+                var seed = Logic.trackById((res && res.tracks) || [], t.videoId)
+                app.playSong(seed || { videoId: t.videoId, title: "", subtitle: "", thumb: "" })
+                if (onDone) onDone()
+            })
+            return
+        }
+        app.openBrowse({ browseId: t.browseId, kind: t.target === "artist" ? "artist" : "", title: "" })
+        if (onDone) onDone()
+    }
+
     // Bring the Now Playing page forward without stacking duplicates.
     function openNowPlaying() {
         if (pageStack.currentPage && pageStack.currentPage.objectName === "nowPlaying")

@@ -1,5 +1,6 @@
 import QtQuick 2.0
 import Sailfish.Silica 1.0
+import "../logic.js" as Logic
 
 // Music search — works signed out. Tap a result to play it through the audio engine.
 // The SearchField is kept OUTSIDE the ListView: as a list header it lost active focus on every
@@ -12,11 +13,37 @@ Page {
     property bool searching: false
     property string errorText: ""
     property string query: ""
+    // A pasted YouTube link instead of a query (logic.js linkTarget): no search runs, Enter opens it.
+    readonly property var link: Logic.linkTarget(query)
+    property bool opening: false
+
+    function openLink() {
+        if (!page.link || page.opening)
+            return
+        var q = page.query
+        page.opening = true
+        if (page.link.target) {
+            app.openLinkTarget(page.link, function() { page.opening = false })
+            return
+        }
+        // No id in the link (an @handle): YouTube's resolver says what it is.
+        app.backend.musicResolveLink(q.trim(), function(res) {
+            if (page.query !== q) { page.opening = false; return }   // the text changed meanwhile
+            if (res.ok) {
+                app.openLinkTarget(res, function() { page.opening = false })
+            } else {
+                page.opening = false
+                page.errorText = qsTr("That link doesn't point to a song, album, playlist or artist.")
+            }
+        })
+    }
 
     Connections {
         target: app.backend
         onMusicResults: {
             page.searching = false
+            if (page.link)
+                return    // a search that was in flight before a link was pasted
             page.errorText = ""
             page.results = items
         }
@@ -32,7 +59,7 @@ Page {
         interval: 450
         onTriggered: {
             var q = page.query.trim()
-            if (q.length === 0) { page.results = []; page.searching = false; return }
+            if (q.length === 0 || page.link) { page.results = []; page.searching = false; return }
             page.searching = true
             app.backend.musicSearch(q)
         }
@@ -41,11 +68,11 @@ Page {
     SearchField {
         id: searchField
         anchors { top: parent.top; left: parent.left; right: parent.right }
-        placeholderText: qsTr("Search songs, artists, albums")
+        placeholderText: qsTr("Search or paste a link")
         inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText
-        EnterKey.iconSource: "image://theme/icon-m-enter-close"
-        EnterKey.onClicked: focus = false
-        onTextChanged: { page.query = text; debounce.restart() }
+        EnterKey.iconSource: page.link ? "image://theme/icon-m-enter-accept" : "image://theme/icon-m-enter-close"
+        EnterKey.onClicked: { if (page.link) page.openLink(); else focus = false }
+        onTextChanged: { page.query = text; page.errorText = ""; debounce.restart() }
         Component.onCompleted: forceActiveFocus()
     }
 
@@ -63,8 +90,17 @@ Page {
             BusyIndicator {
                 anchors.horizontalCenter: parent.horizontalCenter
                 size: BusyIndicatorSize.Medium
-                running: page.searching
-                visible: page.searching
+                running: page.searching || page.opening
+                visible: running
+            }
+            Label {
+                x: Theme.horizontalPageMargin
+                width: parent.width - 2 * Theme.horizontalPageMargin
+                visible: !!page.link && !page.opening && page.errorText.length === 0
+                text: qsTr("Press Enter to open this link.")
+                color: Theme.secondaryHighlightColor
+                wrapMode: Text.Wrap
+                font.pixelSize: Theme.fontSizeSmall
             }
             Label {
                 x: Theme.horizontalPageMargin

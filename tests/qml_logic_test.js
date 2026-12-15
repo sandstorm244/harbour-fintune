@@ -172,6 +172,33 @@ test("artUrl upscales Google and YouTube art", function () {
     eq(L.artUrl("https://i.ytimg.com/vi/x/mqdefault.jpg", 300), "https://i.ytimg.com/vi/x/hqdefault.jpg");
     eq(L.artUrl("", 300), "");
 });
+test("looksLikeYoutubeLink: pasted links, not queries", function () {
+    eq(L.looksLikeYoutubeLink("https://music.youtube.com/watch?v=dQw4w9WgXcQ&si=x"), true);
+    eq(L.looksLikeYoutubeLink(" youtu.be/dQw4w9WgXcQ "), true);
+    eq(L.looksLikeYoutubeLink("youtube.com"), false);
+    eq(L.looksLikeYoutubeLink("youtube.com remix"), false);
+    eq(L.looksLikeYoutubeLink("https://notyoutube.com/watch?v=dQw4w9WgXcQ"), false);
+    eq(L.looksLikeYoutubeLink("https://example.com/youtube.com/x"), false);
+});
+test("trackById", function () {
+    var t = [{ videoId: "a", title: "A" }, { videoId: "b", title: "B" }];
+    eq(L.trackById(t, "b").title, "B");
+    eq(L.trackById(t, "c"), null);
+    eq(L.trackById(null, "a"), null);
+});
+test("linkTarget: songs, playlists, albums, artists", function () {
+    eq(plain(L.linkTarget("https://music.youtube.com/watch?v=dQw4w9WgXcQ&list=RDAMVMdQw4w9WgXcQ")),
+       { target: "song", videoId: "dQw4w9WgXcQ" });
+    eq(plain(L.linkTarget("https://youtu.be/dQw4w9WgXcQ?si=abc")), { target: "song", videoId: "dQw4w9WgXcQ" });
+    eq(plain(L.linkTarget("youtube.com/shorts/dQw4w9WgXcQ")), { target: "song", videoId: "dQw4w9WgXcQ" });
+    eq(plain(L.linkTarget("https://music.youtube.com/playlist?list=OLAK5uy_abc-DEF&si=x")),
+       { target: "playlist", browseId: "VLOLAK5uy_abc-DEF" });
+    eq(plain(L.linkTarget("https://music.youtube.com/browse/MPREb_abc123")),
+       { target: "playlist", browseId: "MPREb_abc123" });
+    eq(plain(L.linkTarget("https://music.youtube.com/channel/UCabc_123")), { target: "artist", browseId: "UCabc_123" });
+    eq(plain(L.linkTarget("https://www.youtube.com/@someone")), { target: "" });
+    eq(L.linkTarget("daft punk"), null);
+});
 test("browseTarget routes songs, artists, channels and lists", function () {
     eq(L.browseTarget({ videoId: "v", browseId: "UCx" }), "song");
     eq(L.browseTarget({ kind: "artist", browseId: "MPx" }), "artist");

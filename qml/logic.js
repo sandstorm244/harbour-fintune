@@ -197,6 +197,49 @@ function browseTarget(item) {
     return item.browseId ? "playlist" : ""
 }
 
+// The track with this videoId in a list, or null.
+function trackById(tracks, videoId) {
+    for (var i = 0; i < (tracks || []).length; i++)
+        if (tracks[i] && tracks[i].videoId === videoId)
+            return tracks[i]
+    return null
+}
+
+// Whether search-field text is a pasted YouTube link rather than a query: one word whose host is
+// youtube.com (any subdomain: www., m., music.) or youtu.be, followed by a path. A bare
+// "youtube.com" stays a search.
+function looksLikeYoutubeLink(text) {
+    var t = String(text || "").trim()
+    if (!t || /\s/.test(t))
+        return false
+    return /^(https?:\/\/)?([\w-]+\.)*(youtube\.com|youtu\.be)\//i.test(t)
+}
+
+// What a pasted link opens, in browseTarget's terms: {target: "song", videoId},
+// {target: "playlist", browseId} (playlist or album) or {target: "artist", browseId}; null when
+// it isn't a YouTube link, {target: ""} when it is one without an id (an @handle, a feed page):
+// the page then asks YouTube's resolver (ytm.resolve_link). A watch link that also names a list
+// plays the song, as YouTube does.
+function linkTarget(text) {
+    if (!looksLikeYoutubeLink(text))
+        return null
+    var t = String(text).trim()
+    var m = /youtu\.be\/([\w-]{11})/.exec(t) || /[?&]v=([\w-]{11})/.exec(t)
+            || /\/(?:shorts|embed|live)\/([\w-]{11})/.exec(t)
+    if (m)
+        return { target: "song", videoId: m[1] }
+    m = /[?&]list=([\w-]+)/.exec(t)
+    if (m)
+        return { target: "playlist", browseId: "VL" + m[1] }
+    m = /\/(?:channel|browse)\/(UC[\w-]+)/.exec(t)
+    if (m)
+        return { target: "artist", browseId: m[1] }
+    m = /\/browse\/((?:MPREb_|VL)[\w-]+)/.exec(t)
+    if (m)
+        return { target: "playlist", browseId: m[1] }
+    return { target: "" }
+}
+
 // Index of the synced lyric line playing at `posMs`: the last line that has started, -1 before
 // the first. Lines are sorted by t (ms).
 function lyricLineAt(lines, posMs) {

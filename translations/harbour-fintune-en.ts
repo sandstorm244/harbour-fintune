@@ -116,37 +116,37 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="167"/>
+        <location filename="../qml/Backend.qml" line="172"/>
         <source>search failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="174"/>
+        <location filename="../qml/Backend.qml" line="179"/>
         <source>couldn&apos;t load home</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="259"/>
+        <location filename="../qml/Backend.qml" line="264"/>
         <source>Requesting a code…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="312"/>
+        <location filename="../qml/Backend.qml" line="317"/>
         <source>Importing from browser…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="320"/>
+        <location filename="../qml/Backend.qml" line="325"/>
         <source>Imported, but the session looks signed out.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="329"/>
+        <location filename="../qml/Backend.qml" line="334"/>
         <source>Signed in as %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/Backend.qml" line="330"/>
+        <location filename="../qml/Backend.qml" line="335"/>
         <source>Imported %n cookie(s).</source>
         <translation>
             <numerusform>Imported %n cookie.</numerusform>
@@ -154,42 +154,42 @@
         </translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="333"/>
+        <location filename="../qml/Backend.qml" line="338"/>
         <source>Import failed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="539"/>
+        <location filename="../qml/Backend.qml" line="544"/>
         <source>update failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="570"/>
+        <location filename="../qml/Backend.qml" line="575"/>
         <source>Downloading the importable yt-dlp…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="608"/>
+        <location filename="../qml/Backend.qml" line="613"/>
         <source>Starting…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="616"/>
+        <location filename="../qml/Backend.qml" line="621"/>
         <source>Checking for the latest provider…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="726"/>
+        <location filename="../qml/Backend.qml" line="731"/>
         <source>Enter this code to sign in.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="733"/>
+        <location filename="../qml/Backend.qml" line="738"/>
         <source>Signed in.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="735"/>
+        <location filename="../qml/Backend.qml" line="740"/>
         <source>Login failed.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1053,67 +1053,77 @@ It runs sandboxed by Deno: network only, no file writes, no subprocesses, no nat
 <context>
     <name>SearchPage</name>
     <message>
-        <location filename="../qml/pages/SearchPage.qml" line="44"/>
-        <source>Search songs, artists, albums</source>
+        <location filename="../qml/pages/SearchPage.qml" line="36"/>
+        <source>That link doesn&apos;t point to a song, album, playlist or artist.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SearchPage.qml" line="96"/>
+        <location filename="../qml/pages/SearchPage.qml" line="71"/>
+        <source>Search or paste a link</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/SearchPage.qml" line="100"/>
+        <source>Press Enter to open this link.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/SearchPage.qml" line="132"/>
         <source>Play next</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SearchPage.qml" line="97"/>
+        <location filename="../qml/pages/SearchPage.qml" line="133"/>
         <source>Add to queue</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SearchPage.qml" line="98"/>
+        <location filename="../qml/pages/SearchPage.qml" line="134"/>
         <source>Add to playlist</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SearchPage.qml" line="100"/>
+        <location filename="../qml/pages/SearchPage.qml" line="136"/>
         <source>Remove download</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SearchPage.qml" line="100"/>
+        <location filename="../qml/pages/SearchPage.qml" line="136"/>
         <source>Download</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SearchPage.qml" line="105"/>
+        <location filename="../qml/pages/SearchPage.qml" line="141"/>
         <source>Like</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SearchPage.qml" line="107"/>
+        <location filename="../qml/pages/SearchPage.qml" line="143"/>
         <source>Dislike</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SearchPage.qml" line="139"/>
+        <location filename="../qml/pages/SearchPage.qml" line="175"/>
         <source>Artist</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SearchPage.qml" line="140"/>
+        <location filename="../qml/pages/SearchPage.qml" line="176"/>
         <source>Album</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SearchPage.qml" line="141"/>
+        <location filename="../qml/pages/SearchPage.qml" line="177"/>
         <source>Playlist</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SearchPage.qml" line="173"/>
+        <location filename="../qml/pages/SearchPage.qml" line="209"/>
         <source>Search YouTube Music</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SearchPage.qml" line="174"/>
+        <location filename="../qml/pages/SearchPage.qml" line="210"/>
         <source>Songs, artists, albums — no sign-in needed to play.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1542,12 +1552,12 @@ It runs sandboxed by Deno: network only, no file writes, no subprocesses, no nat
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="727"/>
+        <location filename="../qml/harbour-fintune.qml" line="743"/>
         <source>Couldn&apos;t play the next few tracks — stopped.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="863"/>
+        <location filename="../qml/harbour-fintune.qml" line="879"/>
         <source>Loading…</source>
         <translation type="unfinished"></translation>
     </message>

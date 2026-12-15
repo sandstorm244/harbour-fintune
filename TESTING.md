@@ -185,6 +185,12 @@ result reaches the screen or the speaker. Lines without it are only checked here
       (Auto: `browseTarget`.)
 - [ ] Search: top result card, songs, artists, albums, playlists, podcast episodes; a failed
       search shows its error. (Auto: `YtmSweepFixes`, `searchOutcome`.)
+- [ ] Paste a YouTube link into Search: no search runs and it says "Press Enter to open this
+      link". Enter on a song link (music.youtube.com/watch, youtu.be) plays it with its title and
+      art, radio behind it; a playlist or album link (playlist?list=, browse/MPREb_…) opens the
+      tracklist; a channel/UC… link or an @handle (music.youtube.com/@RickAstleyYT, also on
+      www.youtube.com) the artist. A link to a feed page says it doesn't point to anything.
+      (Auto: `looksLikeYoutubeLink`, `linkTarget`, `trackById`, `YtmResolveLink`.)
 - [ ] Artist page: songs play from the tapped one; albums and singles open; "Show all songs".
 - [ ] A long playlist loads every track. (Auto: `YtmPlaylistContinuation`.)
 

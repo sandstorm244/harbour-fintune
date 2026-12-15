@@ -132,6 +132,11 @@ Item {
         lane.call("youfish.release_playback", [videoId], function() {})
     }
 
+    // What a pasted link without an id (an @handle) opens → caller callback ({ok, target, …}).
+    function musicResolveLink(url, callback) {
+        py.call("ytm.resolve_link", [url], function(res) { callback(res || {}) })
+    }
+
     // Song radio (autoplay continuation) for a videoId → caller callback.
     function musicRadio(videoId, callback) {
         py.call("ytm.get_radio", [videoId, 25], function(res) { callback(res || {}) })

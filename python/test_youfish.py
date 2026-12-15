@@ -1778,6 +1778,50 @@ class SponsorBlockSegments(unittest.TestCase):
 
 # --- Loudness normalization: /player loudnessDb extraction --------------------------------- #
 
+class YtmResolveLink(unittest.TestCase):
+    """ytm.resolve_link(): a pasted link without an id (an @handle) asked of YouTube's resolver,
+    always as a music.youtube.com URL."""
+
+    def setUp(self):
+        import ytm
+        self.ytm = ytm
+        self._inner = ytm._innertube
+        self.asked = []
+
+    def tearDown(self):
+        self.ytm._innertube = self._inner
+
+    def _answer(self, endpoint):
+        def fake(ep, body, **k):
+            self.asked.append((ep, body.get("url")))
+            return {"endpoint": endpoint}
+        self.ytm._innertube = fake
+
+    def test_handle_is_an_artist_asked_on_the_music_host(self):
+        self._answer({"browseEndpoint": {"browseId": "UCuAXFkgsw1L7xaCfnd5JJOw",
+            "browseEndpointContextSupportedConfigs": {"browseEndpointContextMusicConfig":
+                {"pageType": "MUSIC_PAGE_TYPE_ARTIST"}}}})
+        res = self.ytm.resolve_link("https://www.youtube.com/@RickAstleyYT?si=x")
+        self.assertEqual(res, {"ok": True, "target": "artist", "browseId": "UCuAXFkgsw1L7xaCfnd5JJOw"})
+        self.assertEqual(self.asked, [("navigation/resolve_url", "https://music.youtube.com/@RickAstleyYT?si=x")])
+
+    def test_album_song_and_nothing(self):
+        self._answer({"browseEndpoint": {"browseId": "MPREb_abc"}})
+        self.assertEqual(self.ytm.resolve_link("music.youtube.com/x")["target"], "playlist")
+        self._answer({"watchEndpoint": {"videoId": "dQw4w9WgXcQ"}})
+        self.assertEqual(self.ytm.resolve_link("music.youtube.com/x")["videoId"], "dQw4w9WgXcQ")
+        self._answer({"urlEndpoint": {"url": "https://www.youtube.com/feed"}})
+        self.assertFalse(self.ytm.resolve_link("music.youtube.com/feed")["ok"])
+
+    def test_not_a_link_and_failure(self):
+        self.assertFalse(self.ytm.resolve_link("rick astley")["ok"])
+        def boom(ep, body, **k):
+            raise OSError("offline")
+        self.ytm._innertube = boom
+        self.assertEqual(self.ytm.resolve_link("https://music.youtube.com/@x"),
+                         {"ok": False, "error": "offline"})
+
+
 class PlayerLoudness(unittest.TestCase):
     """ytm.player_loudness(): pull playerConfig.audioConfig.loudnessDb out of an InnerTube /player
     response for playtime volume normalization. Absent field / a bad request → None (the caller

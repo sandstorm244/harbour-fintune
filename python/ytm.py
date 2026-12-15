@@ -1726,6 +1726,40 @@ def get_radio(video_id, limit=25):
     return {"tracks": tracks}
 
 
+_LINK_PATH = re.compile(r"^(?:https?://)?(?:[\w-]+\.)*(?:youtube\.com|youtu\.be)(/\S*)$", re.I)
+_PLAYLIST_PAGES = ("MUSIC_PAGE_TYPE_ALBUM", "MUSIC_PAGE_TYPE_PLAYLIST", "MUSIC_PAGE_TYPE_AUDIOBOOK",
+                   "MUSIC_PAGE_TYPE_PODCAST_SHOW_DETAIL_PAGE")
+
+
+def resolve_link(url):
+    """What a pasted YouTube link opens, for the links that name no id (music.youtube.com/@handle,
+    /c/…, /user/…): YouTube's own resolver says. Any youtube.com host is asked as
+    music.youtube.com, because the music client answers www links with a bare urlEndpoint.
+    Returns {ok, target, videoId | browseId} with target song|artist|playlist (logic.js
+    linkTarget's terms), or {ok: False, error}."""
+    m = _LINK_PATH.match((url or "").strip())
+    if not m:
+        return {"ok": False, "error": "not a YouTube link"}
+    try:
+        data = _innertube("navigation/resolve_url", {"url": "https://music.youtube.com" + m.group(1)})
+    except Exception as ex:
+        _log("resolve_link failed: %s" % ex)
+        return {"ok": False, "error": str(ex)}
+    ep = (data or {}).get("endpoint") or {}
+    vid = (ep.get("watchEndpoint") or {}).get("videoId")
+    if vid:
+        return {"ok": True, "target": "song", "videoId": vid}
+    be = ep.get("browseEndpoint") or {}
+    bid = be.get("browseId") or ""
+    page = (((be.get("browseEndpointContextSupportedConfigs") or {})
+             .get("browseEndpointContextMusicConfig") or {}).get("pageType") or "")
+    if bid.startswith("UC"):
+        return {"ok": True, "target": "artist", "browseId": bid}
+    if bid and (page in _PLAYLIST_PAGES or bid.startswith(("VL", "MPREb_"))):
+        return {"ok": True, "target": "playlist", "browseId": bid}
+    return {"ok": False, "error": "nothing to open"}
+
+
 def _fast_player_loudness(video_id):
     """loudnessDb from the engine's InnerTube player client, or None. Signed out, the WEB_REMIX
     /player below answers "The page needs to be reloaded" with no audioConfig, so without this
