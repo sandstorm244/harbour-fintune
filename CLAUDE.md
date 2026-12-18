@@ -81,7 +81,8 @@ node tests/qml_logic_test.js     # qml/logic.js — the app's pure decisions
   continuation), shuffle/unshuffle, queue edits, the audio ladder, normalization gain and its
   source (download → resolve → fetch), SponsorBlock, routing, repeat/end-of-track, the radio
   request race guards (`radioSnapshot`/`radioStale`, `radioTailSeed`, `continuationAction`),
-  download lookups and the `dlActive` map, the Jolla Phone (2026) speaker channel mode (`speakerChannelMode`), the rating toggle, Backend's search/session answer
+  download lookups and the `dlActive` map, the Jolla Phone (2026) speaker channel mode (`speakerChannelMode`), when a song gets the
+  now-playing pop-up (`trackBanner`), the rating toggle, Backend's search/session answer
   shaping, home shelf replacement, the EQ preset table and the SponsorBlock menu mapping. QML
   applies the result. The node harness rejects ES6
   syntax Qt 5.6 can't parse. Put new decision logic there, with a test.

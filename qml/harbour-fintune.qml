@@ -160,6 +160,38 @@ ApplicationWindow {
     }
     Component.onCompleted: app.applyAudio()
 
+    // "Now playing" pop-up (Settings → Show each new song): when a new song starts while the app
+    // is in the background. Logic.trackBanner decides; the Loader keeps a device without the
+    // Nemo.Notifications plugin working, just without the pop-up.
+    property string bannerAnnouncedId: ""
+    function checkTrackBanner() {
+        var r = Logic.trackBanner(app.bannerAnnouncedId, app.npId, player.playing,
+                                  backend.trackBanner, Qt.application.active)
+        if (r.announcedId !== app.bannerAnnouncedId)     // once per song, with the reason
+            console.log("FinTune: pop-up " + (r.show ? "shown" : "skipped")
+                        + " (setting " + (backend.trackBanner ? "on" : "off")
+                        + ", app " + (Qt.application.active ? "in front" : "in background")
+                        + ", notifier " + (trackNotifier.item ? "loaded" : "missing") + ")")
+        app.bannerAnnouncedId = r.announcedId
+        if (r.show && trackNotifier.item)
+            trackNotifier.item.announce(app.npTitle, app.npArtist)
+    }
+    onNpIdChanged: app.checkTrackBanner()
+    Connections {
+        target: player
+        onPlayingChanged: app.checkTrackBanner()
+    }
+    Loader {
+        id: trackNotifier
+        source: Qt.resolvedUrl("TrackNotifier.qml")
+        onStatusChanged: {
+            if (status === Loader.Error)
+                console.log("FinTune: Nemo.Notifications unavailable — no now-playing pop-up")
+            else if (status === Loader.Ready)
+                console.log("FinTune: now-playing notifier ready")
+        }
+    }
+
     // MPRIS (lockscreen) controls.
     MprisControls {
         np: nowPlaying

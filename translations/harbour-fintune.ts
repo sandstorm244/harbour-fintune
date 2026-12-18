@@ -111,84 +111,84 @@
 <context>
     <name>Backend</name>
     <message>
-        <location filename="../qml/Backend.qml" line="112"/>
+        <location filename="../qml/Backend.qml" line="113"/>
         <source>resolve failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="172"/>
+        <location filename="../qml/Backend.qml" line="173"/>
         <source>search failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="179"/>
+        <location filename="../qml/Backend.qml" line="180"/>
         <source>couldn&apos;t load home</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="264"/>
+        <location filename="../qml/Backend.qml" line="265"/>
         <source>Requesting a code…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="317"/>
+        <location filename="../qml/Backend.qml" line="318"/>
         <source>Importing from browser…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="325"/>
+        <location filename="../qml/Backend.qml" line="326"/>
         <source>Imported, but the session looks signed out.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="334"/>
+        <location filename="../qml/Backend.qml" line="335"/>
         <source>Signed in as %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/Backend.qml" line="335"/>
+        <location filename="../qml/Backend.qml" line="336"/>
         <source>Imported %n cookie(s).</source>
         <translation type="unfinished">
             <numerusform></numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="338"/>
+        <location filename="../qml/Backend.qml" line="339"/>
         <source>Import failed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="544"/>
+        <location filename="../qml/Backend.qml" line="551"/>
         <source>update failed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="575"/>
+        <location filename="../qml/Backend.qml" line="582"/>
         <source>Downloading the importable yt-dlp…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="613"/>
+        <location filename="../qml/Backend.qml" line="620"/>
         <source>Starting…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="621"/>
+        <location filename="../qml/Backend.qml" line="628"/>
         <source>Checking for the latest provider…</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="731"/>
+        <location filename="../qml/Backend.qml" line="738"/>
         <source>Enter this code to sign in.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="738"/>
+        <location filename="../qml/Backend.qml" line="745"/>
         <source>Signed in.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/Backend.qml" line="740"/>
+        <location filename="../qml/Backend.qml" line="747"/>
         <source>Login failed.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1315,37 +1315,47 @@ It runs sandboxed by Deno: network only, no file writes, no subprocesses, no nat
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="208"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="209"/>
+        <source>Show each new song</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="210"/>
+        <source>A short pop-up with the title and artist when a new song starts while FinTune is in the background, for a glance while driving or in another app.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="218"/>
         <source>Downloads</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="211"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="221"/>
         <source>Folder</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="212"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="222"/>
         <source>App folder (default)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="223"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="233"/>
         <source>Tracks are saved here. Tap Folder to change it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="224"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="234"/>
         <source>Tracks are saved in the app&apos;s own private folder by default — pick a folder like Music or an SD card to find them in the file manager.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="233"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="243"/>
         <source>Reset to app folder</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="246"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="256"/>
         <source>Couldn&apos;t use that folder.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1475,85 +1485,93 @@ It runs sandboxed by Deno: network only, no file writes, no subprocesses, no nat
     </message>
 </context>
 <context>
+    <name>TrackNotifier</name>
+    <message>
+        <location filename="../qml/TrackNotifier.qml" line="15"/>
+        <source>Now playing</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>harbour-fintune</name>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="490"/>
+        <location filename="../qml/harbour-fintune.qml" line="522"/>
         <source>Sign in to use playlists</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="504"/>
+        <location filename="../qml/harbour-fintune.qml" line="536"/>
         <source>Like removed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="504"/>
+        <location filename="../qml/harbour-fintune.qml" line="536"/>
         <source>Dislike removed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="502"/>
+        <location filename="../qml/harbour-fintune.qml" line="534"/>
         <source>Liked</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="503"/>
+        <location filename="../qml/harbour-fintune.qml" line="535"/>
         <source>Disliked</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="522"/>
-        <location filename="../qml/harbour-fintune.qml" line="523"/>
-        <location filename="../qml/harbour-fintune.qml" line="535"/>
+        <location filename="../qml/harbour-fintune.qml" line="554"/>
+        <location filename="../qml/harbour-fintune.qml" line="555"/>
+        <location filename="../qml/harbour-fintune.qml" line="567"/>
         <source>track</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="523"/>
+        <location filename="../qml/harbour-fintune.qml" line="555"/>
         <source>Downloading %1…</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/harbour-fintune.qml" line="538"/>
+        <location filename="../qml/harbour-fintune.qml" line="570"/>
         <source>Queued %n song(s) (%1 already saved)…</source>
         <translation type="unfinished">
             <numerusform></numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/harbour-fintune.qml" line="540"/>
+        <location filename="../qml/harbour-fintune.qml" line="572"/>
         <source>Queued %n song(s)…</source>
         <translation type="unfinished">
             <numerusform></numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="542"/>
+        <location filename="../qml/harbour-fintune.qml" line="574"/>
         <source>All songs already downloaded</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="573"/>
+        <location filename="../qml/harbour-fintune.qml" line="605"/>
         <source>Downloading</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="580"/>
+        <location filename="../qml/harbour-fintune.qml" line="612"/>
         <source>Downloaded</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="580"/>
+        <location filename="../qml/harbour-fintune.qml" line="612"/>
         <source>Download failed: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="743"/>
+        <location filename="../qml/harbour-fintune.qml" line="775"/>
         <source>Couldn&apos;t play the next few tracks — stopped.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/harbour-fintune.qml" line="879"/>
+        <location filename="../qml/harbour-fintune.qml" line="911"/>
         <source>Loading…</source>
         <translation type="unfinished"></translation>
     </message>

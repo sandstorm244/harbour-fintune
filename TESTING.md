@@ -161,6 +161,12 @@ result reaches the screen or the speaker. Lines without it are only checked here
       `normal` in every orientation. Unverified: a USB-C headset or dongle. Other phones never
       log anything but `normal`. (Auto: `speakerSwapDevice`, `speakerChannelMode`, `HwRelease`.)
 
+- [ ] Settings → Show each new song on, FinTune in the background (another app open, or the
+      home screen): each new song pops up a short banner with its title and artist (log:
+      `FinTune: pop-up shown` then `now-playing pop-up published`), which doesn't stay in the notification list. Pausing and
+      resuming doesn't repeat it. With FinTune on screen, or the switch off, nothing pops up, and
+      minimising mid-song doesn't announce that song late. (Auto: `trackBanner`.)
+
 ### SponsorBlock
 
 - [ ] A music video with a non-music intro skips it.

@@ -3791,6 +3791,9 @@ _SETTINGS_DEFAULTS = {"player_client": "",
                       # skip_disliked: auto-skip songs you've disliked during autoplay.
                       "autoplay": True,
                       "skip_disliked": False,
+                      # track_banner: a short pop-up with the title and artist when a new song
+                      # starts while the app is in the background (glanceable, e.g. while driving).
+                      "track_banner": False,
                       # SponsorBlock: skip community-marked segments (fetched from sponsor.ajay.app).
                       # Master switch + a per-category action: "skip" (auto-skip), "manual" (show a
                       # tap-to-skip button), or absent/"off" (ignore). Applied client-side by the

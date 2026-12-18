@@ -45,6 +45,7 @@ Item {
     property real normMaxBoostDb: 12.0   // ceiling on normalization boost (0 = attenuate-only)
     property bool autoplay: true         // keep playing related songs (radio) when the queue ends
     property bool skipDisliked: false    // auto-skip disliked songs during autoplay
+    property bool trackBanner: false     // pop-up with title + artist when a song starts in the background
     property var  dislikedIds: []        // videoIds you've disliked (for skip-disliked)
     property var downloads: []           // completed downloads [{id,title,kind,path}]
 
@@ -364,6 +365,7 @@ Item {
             backend.normMaxBoostDb = (s.norm_max_boost_db === undefined) ? 12.0 : s.norm_max_boost_db
             backend.autoplay = (s.autoplay === undefined) ? true : !!s.autoplay
             backend.skipDisliked = !!s.skip_disliked
+            backend.trackBanner = !!s.track_banner
             backend.sponsorBlock = (s.sponsorblock === undefined) ? true : !!s.sponsorblock
             if (s.sponsorblock_actions && typeof s.sponsorblock_actions === "object")
                 backend.sbActions = s.sponsorblock_actions
@@ -378,6 +380,11 @@ Item {
     function setSkipDisliked(on) {
         py.call("youfish.set_setting", ["skip_disliked", !!on], function(s) {
             if (s) backend.skipDisliked = !!s.skip_disliked
+        })
+    }
+    function setTrackBanner(on) {
+        py.call("youfish.set_setting", ["track_banner", !!on], function(s) {
+            if (s) backend.trackBanner = !!s.track_banner
         })
     }
 

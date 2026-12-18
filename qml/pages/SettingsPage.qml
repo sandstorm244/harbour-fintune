@@ -205,6 +205,16 @@ Page {
                 onClicked: app.backend.setSkipDisliked(!app.backend.skipDisliked)
             }
 
+            TextSwitch {
+                text: qsTr("Show each new song")
+                description: qsTr("A short pop-up with the title and artist when a new song starts "
+                                  + "while FinTune is in the background, for a glance while "
+                                  + "driving or in another app.")
+                automaticCheck: false
+                checked: app.backend.trackBanner
+                onClicked: app.backend.setTrackBanner(!app.backend.trackBanner)
+            }
+
             SectionHeader { text: qsTr("Downloads") }
 
             ValueButton {

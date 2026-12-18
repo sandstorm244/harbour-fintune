@@ -586,3 +586,15 @@ function speakerChannelMode(isSwapDevice, orientation, sink) {
         return CHANNELS_SWAP;
     return CHANNELS_NORMAL;
 }
+
+// --- "now playing" pop-up ---------------------------------------------------------------------
+// A new song announces itself once, when it actually starts playing (not on a queued switch that
+// then fails, nor on pause/resume). announcedId is the last song that got this far, shown or not:
+// a song that started while the app was on screen doesn't pop up later when the app is minimised.
+// The pop-up only shows with the setting on and the app in the background; in front, the player
+// already shows the song. Returns {announcedId, show}.
+function trackBanner(announcedId, trackId, playing, enabled, appActive) {
+    if (!playing || !trackId || trackId === announcedId)
+        return { announcedId: announcedId, show: false };
+    return { announcedId: trackId, show: !!enabled && !appActive };
+}

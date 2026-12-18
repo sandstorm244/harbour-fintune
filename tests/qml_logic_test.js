@@ -421,6 +421,23 @@ test("speakerChannelMode: swap one landscape, mono upright, only on the speaker"
     eq(L.speakerChannelMode(false, "landscape-inverted", spk), L.CHANNELS_NORMAL);
 });
 
+test("trackBanner: once per song, when it plays, only in the background with the setting on", function () {
+    // (the result object comes from the vm context, so compare its fields)
+    function tb(a, id, playing, on, active) {
+        var r = L.trackBanner(a, id, playing, on, active);
+        return [r.announcedId, r.show];
+    }
+    eq(tb("", "a", true, true, false), ["a", true]);
+    eq(tb("a", "a", true, true, false), ["a", false]);   // pause/resume
+    eq(tb("a", "b", false, true, false), ["a", false]);  // not playing yet
+    eq(tb("a", "", true, true, false), ["a", false]);
+    // in front, or the setting off: nothing shows, but the song counts as announced, so
+    // minimising the app mid-song doesn't pop it up late
+    eq(tb("a", "b", true, true, true), ["b", false]);
+    eq(tb("b", "b", true, true, false), ["b", false]);
+    eq(tb("a", "c", true, false, false), ["c", false]);
+});
+
 // --- the ES5 guard itself ---------------------------------------------------------------------
 test("es5 guard catches ES6 and ignores comments and strings", function () {
     eq(es5Problems("var f = (a) => a"), ["arrow function"]);
